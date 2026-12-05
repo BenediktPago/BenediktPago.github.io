@@ -433,7 +433,7 @@ ninja.data = [{
               window.location.href = "/projects/14_project/";
             },},{id: "projects-symmetric-proofs-in-the-ideal-proof-system",
           title: 'Symmetric Proofs in the Ideal Proof System',
-          description: "Bridges between proofs, communication, and computation. , Isaac Newton Institute, Cambridge",
+          description: "Bridges between proofs, communication, and computation. Isaac Newton Institute, Cambridge",
           section: "Projects",handler: () => {
               window.location.href = "/projects/15_project/";
             },},{id: "projects-symmetric-proofs-in-the-ideal-proof-system",
